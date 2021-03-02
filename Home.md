@@ -20,12 +20,12 @@ Initially, the user lands on the first page which has the names of all users whi
 
 * Login to the docker and Build the image by using the following lines of commands in the terminal(while logging in enter docker hub Username and Password).
     **docker login**
-    **docker build -t ramyaanupoju/photosite651:1.0 .**
-  The above command creates a local dockar image ‘ramyaanupoju/photosite651’ 
+    **docker build -t 9566213921/web651:1.0 .**
+  The above command creates a local dockar image ‘9566213921/web651’ 
 * To launch the container the following command is used 
-    **docker run ramyaanupoju/photosite651:1.0**
+    **docker run 9566213921/web651:1.0**
 * Push the docker image to the registry using the following command 
-    **docker push ramyaanupoju/photosite651:1.0**
+    **docker push 9566213921/web651:1.0**
 **2.2) Creating EC2 instance**
 * Login to an amazon AWS account 
 * Open EC2 
@@ -69,9 +69,9 @@ Initially, the user lands on the first page which has the names of all users whi
 
 * Install docker in the instance -  “sudo snap install docker”
 * Then login to docker – “sudo docker login”
-* Pull the image into EC2 instance – “sudo docker pull ramyaanupoju/photosite651:1.0”
+* Pull the image into EC2 instance – “sudo docker pull 9566213921/web651:1.0”
 * Finally run following command 
- **“sudo docker run -p 3000:3000 –t ramyaanupoju/photosite651:1.0” **
+ **“sudo docker run -p 3000:3000 –t 9566213921/web651:1.0” **
 The application will run Now.
 
 **2.4) UI Pages**
