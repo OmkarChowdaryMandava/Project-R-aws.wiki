@@ -12,11 +12,11 @@ Initially, the user lands on the first page which has the names of all users whi
 **2.1) Creating the Docker image**
 * Create a Dockerfile in your project repository and add the following set of code
 
-![dockerfile](https://drive.google.com/file/d/19FH9pwFl1lPK3ZPNb-Z2rJYyn-xILgub/view?usp=sharing)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/1.png)
 
 * Also create Docker-compose.yml file and add the following set of code in it
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/20.PNG)
+https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/2.png
 
 * Login to the docker and Build the image by using the following lines of commands in the terminal(while logging in enter docker hub Username and Password).
     **docker login**
@@ -32,11 +32,11 @@ Initially, the user lands on the first page which has the names of all users whi
 * Create a new instance by clicking on “Launch instance”
 * Select Ubuntu Server 20.04 LTS (HVM), SSD Volume Type – ami 03d315ad33b9d49c4  (64-bit x86) / ami-06866e21db8917d18 (64-bit Arm)
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/1.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/3.png)
 
 * Select t2.micro as instance type
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/2.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/4.png)
 
 * Next configure the instance, add storage, add tags(if needed, else leave them as default)
 * Configure security group.  
