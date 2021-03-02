@@ -12,7 +12,7 @@ Initially, the user lands on the first page which has the names of all users whi
 **2.1) Creating the Docker image**
 * Create a Dockerfile in your project repository and add the following set of code
 
-![Dockerfile]https://drive.google.com/file/d/19FH9pwFl1lPK3ZPNb-Z2rJYyn-xILgub/view?usp=sharing
+![dockerfile](https://drive.google.com/file/d/19FH9pwFl1lPK3ZPNb-Z2rJYyn-xILgub/view?usp=sharing)
 
 * Also create Docker-compose.yml file and add the following set of code in it
 
