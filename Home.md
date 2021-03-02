@@ -91,7 +91,7 @@ Image 3
 
 ## 4)   Youtube Video
 
-  [PhotoSite Application demonstration video](https://youtu.be/RkYRUSiV_dE) 
+  [PhotoSite Application demonstration video](https://youtu.be/mYxZCiK_EXc) 
 
 
 ## 5. What happens when an instance stops running? What shall I do?
