@@ -16,7 +16,7 @@ Initially, the user lands on the first page which has the names of all users whi
 
 * Also create Docker-compose.yml file and add the following set of code in it
 
-https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/2.png
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/2.png)
 
 * Login to the docker and Build the image by using the following lines of commands in the terminal(while logging in enter docker hub Username and Password).
     **docker login**
@@ -41,30 +41,29 @@ https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/2.png
 * Next configure the instance, add storage, add tags(if needed, else leave them as default)
 * Configure security group.  
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/3.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/5.png)
 
 * Create a new key and download it and launch the instance. 
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/4.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/6.png)
  
 * New instance is created  
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/5.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/7.png)
 
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/6.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/8.png)
 
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/7.png)
 
 * Open PuTTYGen and load the private key which is downloaded while creating an instance
 * In putty  under SSH -> Auth section add the private key for authentication 
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/8.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/9.png)
 
 * Login to PuTTY session using public IPv4 address(this will be available in amazon E2C console 
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/9.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/10.png)
 
 **2.3) Installing Docker on EC2 Instance**
 
@@ -77,14 +76,14 @@ The application will run Now.
 
 **2.4) UI Pages**
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/10.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/11.png)
 
 Image 1: User names are displayed
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/11.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/12.png)
 Image 2: Photos of Barack Obama and the comments for the photos are displayed
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/12.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/13.png)
 Image 3
 
 ## 3)	Discussion on anything that is not working
@@ -101,20 +100,20 @@ While running if an instance stops, the user will lose the working environment a
 Follow the following steps to create AMI
 * Select your instance and click on Actions -> Image and templates -> create image
  
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/13.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/14.png)
 
 * Then create an image
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/14.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/15.png)
  
 * You can see the images you have created under Images -> AMIs
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/15.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/16.png)
  
 IT may take few minutes to create an image
 * Once the image is available click on Launch
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/16.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/17.png)
  
 * After launching an image create an instance as explained in step 2.2. Later, if you try to login, you can run the docker container for your application without setting it up again.
 
@@ -125,12 +124,12 @@ Allocating and Associating Elastic IP
 * Navigate to Network & Security -> Elastic IP
 * Then select the IP you have created and click on Actions -> Associate Elastic IP address
  
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/17.png)
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/18.png)
 
 * Select the instance for which you want to associate elastic IP and give its Private IP address.
 * And then click on Associate
 
-![](https://github.com/RamyaAnupoju/Web_Systems/blob/main/r_aws%20images/17.png) 
+![](https://github.com/OmkarChowdaryMandava/Project-R-aws/blob/main/19.png) 
 
  Now we can access the app with the Elastic IP Address.
 
